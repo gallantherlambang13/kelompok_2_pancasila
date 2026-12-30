@@ -4,18 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quiz Pancasila</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Zilla+Slab:wght@600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header class="kepala-quiz">
     <h1>Quiz Pancasila</h1>
     <a href="index.html" class="tombol">Kembali ke Mengenal Pancasila</a>
   </header>
   <main>
     <section class="quiz" id="quiz">
-  <h2 class="judul">Quiz Pancasila</h2>
+  
   <p class="quiz-intro">Uji pemahamanmu tentang lima sila, makna, dan contoh penerapannya.</p>
   <div id="quizBox">
+    <progress id="bar" max="8" value="0" aria-label="Kemajuan quiz"></progress>
     <div class="quiz-progress" id="quizProgress">Pertanyaan 1 dari 5</div>
     <h3 id="quizQuestion"></h3>
     <div id="quizOptions"></div>
@@ -48,21 +50,22 @@ function mulaiQuiz(){
 }
 function tampilkanSoal(){
  const s=soalQuiz[quizIndex];
+ document.getElementById("bar").value=quizIndex+1;
  document.getElementById("quizProgress").textContent=`Pertanyaan ${quizIndex+1} dari ${soalQuiz.length}`;
  document.getElementById("quizQuestion").textContent=s.q;
  document.getElementById("quizFeedback").textContent="";
  document.getElementById("quizNext").disabled=true;
  document.getElementById("quizNext").textContent=quizIndex===soalQuiz.length-1?"Lihat Hasil":"Soal Berikutnya";
  const opts=document.getElementById("quizOptions");opts.innerHTML="";
- s.a.forEach((jawab,i)=>{
-  const b=document.createElement("button");b.className="quiz-option";b.textContent=jawab;
+ s.a.map((jawab,i)=>[jawab,i]).sort(()=>Math.random()-.5).forEach(([jawab,i])=>{
+  const b=document.createElement("button");b.className="quiz-option";b.textContent=jawab;b.dataset.i=i;
   b.onclick=()=>pilihJawaban(i);opts.appendChild(b);
  });
 }
 function pilihJawaban(i){
  if(quizAnswered)return;quizAnswered=true;
  const s=soalQuiz[quizIndex], buttons=document.querySelectorAll(".quiz-option");
- buttons.forEach((b,j)=>{b.disabled=true;if(j===s.c)b.classList.add("benar");else if(j===i)b.classList.add("salah");});
+ buttons.forEach(b=>{const j=+b.dataset.i;b.disabled=true;if(j===s.c)b.classList.add("benar");else if(j===i)b.classList.add("salah");});
  if(i===s.c){quizScore++;document.getElementById("quizFeedback").textContent="Benar! "+s.why;}
  else document.getElementById("quizFeedback").textContent="Belum tepat. "+s.why;
  document.getElementById("quizNext").disabled=false;
