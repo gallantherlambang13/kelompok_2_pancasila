@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mengenal Pancasila</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>Pancasila<small>Kelompok 2</small></b><div><a href="#sila">Lima sila</a><a href="#sejarah">Sejarah</a><a href="quiz.html">Quiz</a></div></nav>
+<header class="hero">
+<div>
+<h1>Lima sila, satu Indonesia</h1>
+<p>Klik lambang di perisai Garuda untuk mengenal arti setiap sila.</p>
+<a class="tombol emas" href="quiz.html">Uji pemahamanmu</a>
+</div>
+<svg class="perisai" viewBox="0 0 300 340"><defs><clipPath id="c"><path d="M20 20H280V180Q275 275 150 325Q25 275 20 180Z"/></clipPath></defs><g clip-path="url(#c)"><g class="bagian" data-i="3" tabindex="0" role="button" aria-label="Sila 4, kepala banteng"><path fill="#c8141d" d="M0 0H150V170H0Z"/><path fill="#111" d="M62 62Q45 55 50 38Q60 55 78 58H102Q120 55 130 38Q135 55 118 62L108 105Q90 128 72 105Z"/></g><g class="bagian" data-i="2" tabindex="0" role="button" aria-label="Sila 3, pohon beringin"><path fill="#fff" d="M150 0H300V170H150Z"/><path fill="#1f6b35" d="M180 85Q170 45 215 40Q265 42 252 85Q235 100 216 88Q200 100 180 85Z"/><path fill="#5a3a1a" d="M210 85H222L228 122H204Z"/></g><g class="bagian" data-i="4" tabindex="0" role="button" aria-label="Sila 5, padi dan kapas"><path fill="#fff" d="M0 170H150V340H0Z"/><path fill="none" stroke="#2f6b3a" stroke-width="3" d="M90 260Q75 225 68 190M90 260Q110 225 114 190"/><ellipse cx="78" cy="224" rx="4" ry="8" fill="#e0a800" transform="rotate(-30 78 224)"/><ellipse cx="70" cy="211" rx="4" ry="8" fill="#e0a800" transform="rotate(-30 70 211)"/><ellipse cx="67" cy="196" rx="4" ry="8" fill="#e0a800" transform="rotate(-30 67 196)"/><ellipse cx="79" cy="202" rx="4" ry="8" fill="#e0a800" transform="rotate(-30 79 202)"/><circle cx="103" cy="222" r="6" fill="#fff" stroke="#2f6b3a" stroke-width="2.5"/><circle cx="110" cy="208" r="6" fill="#fff" stroke="#2f6b3a" stroke-width="2.5"/><circle cx="113" cy="193" r="6" fill="#fff" stroke="#2f6b3a" stroke-width="2.5"/></g><g class="bagian" data-i="1" tabindex="0" role="button" aria-label="Sila 2, rantai"><path fill="#c8141d" d="M150 170H300V340H150Z"/><g fill="none" stroke="#f2c21a" stroke-width="6"><circle cx="190" cy="212" r="13"/><rect x="200" y="202" width="22" height="22"/><circle cx="233" cy="212" r="13"/><rect x="200" y="225" width="22" height="22"/></g></g></g><path fill="none" stroke="#111" stroke-width="7" d="M20 170H280"/><g class="bagian" data-i="0" tabindex="0" role="button" aria-label="Sila 1, bintang"><path fill="#111" stroke="#f2c21a" stroke-width="4" d="M105 120H195V180Q190 215 150 230Q110 215 105 180Z"/><polygon fill="#f2c21a" points="150.0,134.0 158.4,156.4 182.3,157.5 163.6,172.4 170.0,195.5 150.0,182.3 130.0,195.5 136.4,172.4 117.7,157.5 141.6,156.4"/></g><path fill="none" stroke="#f2c21a" stroke-width="8" d="M20 20H280V180Q275 275 150 325Q25 275 20 180Z"/></svg>
+</header>
+<div class="pita">Bhinneka Tunggal Ika: berbeda-beda tetapi tetap satu</div>
+<main id="sila" class="container">
+<div class="kepala"><h2>Pelajari kelima sila</h2><div><span id="hitung" aria-live="polite"></span><progress id="maju" max="5" value="0"></progress></div></div>
+<div class="tab" id="tab"></div>
+<article class="detail">
+<aside><img id="gambar" src="images/sila1.jpeg" alt="Ilustrasi penerapan sila"><p id="lambang"></p></aside>
+<div class="isi">
+<h2 id="judul"></h2>
+<blockquote id="inti"></blockquote>
+<h3>Di kehidupan sehari-hari</h3><ul id="aksi"></ul>
+<details><summary>Baca makna lengkap</summary><p id="makna"></p></details>
+<details><summary>Baca contoh penerapan lengkap</summary><p id="contoh"></p></details>
+<button class="tombol" id="lanjut">Sila berikutnya</button>
+</div>
+</article>
+</main>
+<section class="sejarah" id="sejarah">
+<h2>Bagaimana Pancasila lahir</h2>
+<ol>
+<li><b>1 Juni 1945</b>Soekarno menyampaikan pidato tentang dasar negara dan memperkenalkan nama Pancasila. Kini diperingati sebagai Hari Lahir Pancasila.</li>
+<li><b>22 Juni 1945</b>Panitia Sembilan merumuskan Piagam Jakarta.</li>
+<li><b>18 Agustus 1945</b>PPKI mengesahkan UUD 1945. Rumusan Pancasila tercantum dalam Pembukaannya.</li>
+</ol>
+</section>
+<footer>Pancasila untuk Indonesia, karya Kelompok 2</footer>
+<script>
+const judul = [
+"Sila ke 1: Ketuhanan Yang Maha Esa",
+"Sila ke 2: Kemanusiaan yang Adil dan Beradab",
+"Sila ke 3: Persatuan Indonesia",
+"Sila ke 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+"Sila ke 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+];
+
+const bunyi = [
+"Ketuhanan Yang Maha Esa.",
+"Kemanusiaan yang Adil dan Beradab.",
+"Persatuan Indonesia.",
+"Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+"Keadilan Sosial bagi Seluruh Rakyat Indonesia."
+];
+
+const makna = [
+
+`Ketuhanan Yang Maha Esa memiliki makna bahwa setiap warga negara Indonesia harus percaya dan bertakwa kepada Tuhan Yang Maha Esa sesuai dengan agama dan kepercayaan masing-masing. Sila ini mengajarkan manusia untuk menghormati perbedaan agama, menjunjung tinggi kebebasan beribadah, serta tidak memaksakan keyakinan kepada orang lain. Selain itu, sila pertama juga mengandung nilai toleransi, saling menghargai, dan menjaga kerukunan antarumat beragama agar tercipta kehidupan masyarakat yang damai, harmonis, dan saling menghormati.`,
+
+`Kemanusiaan yang Adil dan Beradab memiliki makna bahwa setiap manusia memiliki hak, kewajiban, dan martabat yang sama sehingga harus diperlakukan secara adil dan penuh rasa hormat. Sila ini mengajarkan kita untuk menjunjung tinggi nilai kemanusiaan, saling menghargai, tidak membeda-bedakan orang berdasarkan suku, agama, ras, maupun status sosial, serta memiliki sikap peduli terhadap sesama. Selain itu, sila kedua mengajarkan pentingnya bersikap adil, sopan, saling membantu, dan tidak melakukan tindakan yang merugikan atau merendahkan orang lain.`,
+
+`Persatuan Indonesia memiliki makna bahwa seluruh masyarakat Indonesia harus menjaga persatuan dan kesatuan meskipun memiliki perbedaan suku, agama, budaya, bahasa, dan adat istiadat. Sila ini mengajarkan pentingnya rasa cinta tanah air, kebersamaan, solidaritas, serta kesediaan untuk mengutamakan kepentingan bangsa di atas kepentingan pribadi atau kelompok. Selain itu, sila ketiga mengingatkan kita bahwa perbedaan bukanlah alasan untuk terpecah belah, melainkan kekayaan bangsa yang harus dihargai dan dijaga bersama demi terciptanya kehidupan yang harmonis.`,
+
+`Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan memiliki makna bahwa setiap keputusan yang berkaitan dengan kepentingan bersama sebaiknya dilakukan melalui musyawarah dengan mengutamakan kebijaksanaan, keadilan, dan rasa tanggung jawab. Sila ini mengajarkan kita untuk menghargai pendapat orang lain, tidak memaksakan kehendak pribadi, serta mengutamakan kepentingan bersama dalam mengambil keputusan. Selain itu, sila keempat menekankan pentingnya sikap demokratis, keterbukaan, dan kesediaan menerima hasil musyawarah demi terciptanya keputusan yang adil dan dapat diterima oleh semua pihak.`,
+
+`Keadilan Sosial bagi Seluruh Rakyat Indonesia memiliki makna bahwa setiap warga negara berhak mendapatkan perlakuan yang adil, kesempatan yang sama, serta kehidupan yang layak dalam berbagai bidang. Sila ini mengajarkan pentingnya keseimbangan antara hak dan kewajiban, sikap saling membantu, menghargai hasil kerja orang lain, serta tidak melakukan tindakan yang merugikan sesama. Selain itu, sila kelima menekankan pentingnya pemerataan kesejahteraan, kepedulian sosial, dan keadilan dalam kehidupan bermasyarakat agar seluruh rakyat Indonesia dapat merasakan manfaat pembangunan dan hidup dengan layak.`
+
+];
+
+const contoh = [
+
+`Menghormati teman atau tetangga yang sedang menjalankan ibadah sesuai dengan agama dan kepercayaannya, tidak mengganggu orang lain ketika beribadah, serta memberikan kebebasan kepada setiap orang untuk menjalankan ajaran agamanya. Selain itu, kita dapat menerapkan sila pertama dengan tidak membeda-bedakan teman berdasarkan agama, tetap menjalin hubungan baik dengan orang yang memiliki keyakinan berbeda, membantu sesama tanpa memandang latar belakang agama, serta menjaga sikap toleransi dalam kehidupan sehari-hari demi menciptakan lingkungan yang rukun dan damai.`,
+
+`Menolong orang yang sedang mengalami kesulitan tanpa memandang latar belakangnya, menghormati hak dan pendapat orang lain, serta tidak melakukan perundungan atau diskriminasi terhadap teman. Selain itu, kita dapat menerapkan sila kedua dengan memperlakukan semua orang secara adil, membantu korban bencana, menghargai orang yang lebih tua maupun lebih muda, serta menyelesaikan permasalahan dengan cara yang baik dan tidak menggunakan kekerasan. Dengan menerapkan nilai kemanusiaan, kita dapat menciptakan lingkungan yang saling menghormati dan penuh kepedulian.`,
+
+`Menghargai perbedaan budaya dan adat istiadat yang ada di Indonesia, berteman dengan siapa saja tanpa membeda-bedakan asal daerah, serta ikut menjaga lingkungan dan keamanan masyarakat. Selain itu, kita dapat menerapkan sila ketiga dengan mengikuti kegiatan gotong royong, menggunakan bahasa Indonesia sebagai bahasa persatuan, menjaga nama baik bangsa, tidak menyebarkan berita bohong yang dapat menimbulkan perpecahan, serta mengutamakan kepentingan bersama dalam kehidupan bermasyarakat. Dengan demikian, persatuan dan kesatuan bangsa dapat terus terjaga meskipun masyarakat Indonesia memiliki banyak perbedaan.`,
+
+`Melakukan musyawarah ketika menentukan keputusan dalam kelompok, menghargai pendapat setiap anggota, serta tidak memaksakan keinginan pribadi kepada orang lain. Selain itu, kita dapat menerapkan sila keempat dengan mengikuti pemilihan ketua kelas secara demokratis, menyelesaikan permasalahan melalui diskusi bersama, memberikan kesempatan kepada setiap orang untuk menyampaikan pendapat, serta menerima hasil keputusan yang telah disepakati bersama dengan penuh tanggung jawab. Dengan menerapkan nilai musyawarah, setiap keputusan dapat diambil secara bijaksana dan hubungan antaranggota masyarakat menjadi lebih harmonis.`,
+
+`Bersikap adil kepada semua teman tanpa membeda-bedakan kemampuan atau latar belakang ekonomi, membantu orang yang membutuhkan, serta menghargai hasil kerja orang lain. Selain itu, kita dapat menerapkan sila kelima dengan membagi tugas kelompok secara adil, tidak mengambil hak orang lain, mengikuti kegiatan sosial untuk membantu masyarakat yang kurang mampu, menggunakan fasilitas umum dengan bertanggung jawab, serta memberikan kesempatan yang sama kepada setiap orang untuk belajar dan berkembang. Dengan menerapkan nilai keadilan sosial, kita dapat membangun kehidupan masyarakat yang sejahtera, saling peduli, dan tidak mementingkan diri sendiri.`
+
+];
+
+
+const lambang=["Bintang","Rantai","Pohon beringin","Kepala banteng","Padi dan kapas"];
+const $=id=>document.getElementById(id);
+const inti=["Percaya kepada Tuhan dan menghormati keyakinan orang lain.","Setiap manusia punya martabat yang sama dan layak diperlakukan adil.","Berbeda suku, agama, dan budaya, tetapi tetap satu bangsa.","Keputusan bersama diambil lewat musyawarah yang bijaksana.","Semua rakyat berhak atas perlakuan, kesempatan, dan kehidupan yang layak."];
+const aksi=[["Tidak mengganggu teman yang sedang beribadah","Berteman tanpa membedakan agama","Menjaga kerukunan di lingkungan"],["Menolong orang yang kesulitan","Menolak perundungan dan diskriminasi","Menyelesaikan masalah tanpa kekerasan"],["Ikut gotong royong","Memakai bahasa Indonesia sebagai bahasa persatuan","Tidak menyebarkan berita bohong"],["Memilih ketua kelas secara demokratis","Mendengarkan pendapat semua anggota","Menerima hasil musyawarah dengan tanggung jawab"],["Membagi tugas kelompok secara adil","Tidak mengambil hak orang lain","Merawat fasilitas umum"]];
+const dibaca=new Set();
+let aktif=0;
+function tampil(i){
+ aktif=i;dibaca.add(i);
+ $("inti").textContent=inti[i];$("aksi").innerHTML=aksi[i].map(x=>`<li>${x}</li>`).join("");
+ document.querySelectorAll("details").forEach(d=>d.open=false);
+ $("maju").value=dibaca.size;$("hitung").textContent=dibaca.size+" dari 5 sila dibuka";
+ $("judul").textContent=judul[i];$("makna").textContent=makna[i];$("contoh").textContent=contoh[i];
+ $("gambar").src="images/sila"+(i+1)+".jpeg";$("lambang").textContent="Lambang: "+lambang[i];
+ [...$("tab").children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
+ document.querySelectorAll(".bagian").forEach(g=>g.classList.toggle("pilih",+g.dataset.i===i));
+}
+lambang.forEach((n,i)=>{const b=document.createElement("button");b.innerHTML=`<b>Sila ${i+1}</b>${n}`;b.onclick=()=>tampil(i);$("tab").appendChild(b);});
+document.querySelectorAll(".bagian").forEach(g=>{
+ const buka=()=>{tampil(+g.dataset.i);$("sila").scrollIntoView({behavior:"smooth"});};
+ g.onclick=buka;g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();buka();}};
+});
+$("lanjut").onclick=()=>{tampil((aktif+1)%5);$("sila").scrollIntoView({behavior:"smooth"});};
+tampil(0);
+</script>
+</body>
+</html>
